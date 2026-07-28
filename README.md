@@ -59,9 +59,6 @@ or open `Assignment-6.ipynb` in Jupyter Notebook / JupyterLab and run all cells.
 
 ## Repository Structure
 ```
-├── Assignment-6.py         # Python script version
 ├── Assignment-6.ipynb      # Jupyter notebook version
 ├── README.md                # Project documentation (this file)
-├── weather_data.csv         # Fetched dataset (generated after running)
-└── confusion_matrix.png     # Confusion matrix plot (generated after running)
 ```
